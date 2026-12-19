@@ -1,0 +1,33 @@
+{
+  "ts": 1797657480,
+  "iso": "2026-12-19 05:18:00 UTC",
+  "scans": {
+    "scanners/bounties.py": {
+      "ok": true,
+      "secs": 4.7,
+      "error": null
+    },
+    "scanners/breed_scan.py": {
+      "ok": true,
+      "secs": 30.2,
+      "error": null
+    },
+    "scanners/bounty_comments_scan.py": {
+      "ok": true,
+      "secs": 21.8,
+      "error": null
+    },
+    "scanners/opire_monitor.py": {
+      "ok": true,
+      "secs": 1.5,
+      "error": null
+    }
+  },
+  "prs": {
+    "checked": 1797657478,
+    "open": 4,
+    "merged": [],
+    "new_comments": []
+  },
+  "cash_hits": []
+}
