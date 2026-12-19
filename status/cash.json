@@ -1,0 +1,17 @@
+{
+  "checked": 1797657332,
+  "adressen": {
+    "3J37AEDGErrG7mttSfUerjyiZwRkEMu8Qr": {
+      "label": "P2SH EUR-route",
+      "sats": 0
+    },
+    "bc1qpj5xmvafwraltwz6awhm0d99xerrz55vs20ul0": {
+      "label": "bech32 BTC-bestemming",
+      "sats": 0
+    },
+    "bc1pp4z0vh34ct7vzpgru3x3ppctz8u57vef0ynrs3rtpyd0dsrkc6dsy69w9r": {
+      "label": "WoS on-chain",
+      "sats": 0
+    }
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "repo": "PrimalHQ/primal-android-app",
+    "nr": 1129,
+    "why": "LB #1055 — 50.000 sats",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "review_comments": 0,
+    "updated": "2026-12-18T04:50:00Z",
+    "checked": 1797657330
+  },
+  {
+    "repo": "PrimalHQ/primal-web-app",
+    "nr": 258,
+    "why": "LB #133 — 50.000 sats",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "review_comments": 0,
+    "updated": "2026-12-18T04:54:43Z",
+    "checked": 1797657331
+  },
+  {
+    "repo": "PrimalHQ/primal-ios-app",
+    "nr": 233,
+    "why": "LB #206 — 50.000 sats",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "review_comments": 0,
+    "updated": "2026-12-18T04:54:55Z",
+    "checked": 1797657331
+  },
+  {
+    "repo": "HiveForensics-AI/knolo-core",
+    "nr": 1809,
+    "why": "Knolo #294 — $1.000-pool",
+    "state": "open",
+    "merged": false,
+    "comments": 0,
+    "review_comments": 0,
+    "updated": "2026-12-19T00:43:33Z",
+    "checked": 1797657331
+  }
+]

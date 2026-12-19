@@ -1,0 +1,7 @@
+**/__pycache__/
+*.pyc
+engine/*.json
+/*.json
+*.log
+.secrets.env
+memory/
