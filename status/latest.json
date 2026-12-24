@@ -1,30 +1,30 @@
 {
-  "ts": 1798062256,
-  "iso": "2026-12-23 21:44:16 UTC",
+  "ts": 1798077704,
+  "iso": "2026-12-24 02:01:44 UTC",
   "scans": {
     "scanners/bounties.py": {
       "ok": true,
-      "secs": 4.1,
+      "secs": 5.7,
       "error": null
     },
     "scanners/breed_scan.py": {
       "ok": true,
-      "secs": 30.1,
+      "secs": 30.4,
       "error": null
     },
     "scanners/bounty_comments_scan.py": {
       "ok": true,
-      "secs": 24.0,
+      "secs": 29.8,
       "error": null
     },
     "scanners/opire_monitor.py": {
       "ok": true,
-      "secs": 1.4,
+      "secs": 2.0,
       "error": null
     }
   },
   "prs": {
-    "checked": 1798062255,
+    "checked": 1798077627,
     "open": 4,
     "merged": [],
     "new_comments": []
